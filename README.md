@@ -311,7 +311,7 @@ Full version: Oberheim DMX, Drumulator, Korg KR-55, Korg Minipops, LinnDrum, Rol
 
 ## HOW TO CHECK YOUR PERSONAL LICENSE KEYFILE INSTALLATION?
 
-Over **FroeZe** (and **FroeZe-SX**, **FroeZe-X** expanders), **QuadPercs**, or (future) **DeXtral** module, just do a right-mouse click to bring its contextual menu. At the bottom of this menu, if the grayed entry indicates **License (V2):** (followed by your partial license key - most digits are masked by 4-star characters) - first (before "stars") must be **six digits**, then **four digits as trailing** after the stars - that meaning your license keyfile is valid for **all OhmerPrems modules**. All are explained in the email body when you receive your personal license V2 keyfile!
+Over **FroeZe** (and **FroeZe-SX** & **FroeZe-X** expanders), or **QuadPercs** module, just do a right-mouse click to bring its contextual menu. At the bottom of this menu, if the grayed entry indicates **License (V2):** (followed by your partial license key - most digits are masked by 4-star characters) - first (before "stars") must be **six digits**, then **four digits as trailing** after the stars - that meaning your license keyfile is valid for **all OhmerPrems modules**. All are explained in the email body when you receive your personal license V2 keyfile!
 
 Otherwise, the same grayed menu entry indicates **Free/Trial**, followed by limitation/restriction summary between brackets.
 
@@ -323,7 +323,7 @@ If your personal license V2 keyfile is correctly installed, the partial key of t
 
 From **FranKe** module, the process is different: press its **SETUP** button (identified by a printed "gear" on the panel): the license status is visible on track 8 display. Press the same button (identified by a printed "exit door" on the panel) to exit SETUP and return to production.
 
-Other modules such **DeXtral Kompakt**, **Vektor**, its **VX** expander, **KlokSpid MkII**, its **KX** expander, and **KordZ** modules always mention **Licensed (full version for everyone)**, whatever a license V2 keyfile is installed or not. These modules always operate as full without any restriction.
+Other modules such **DeXtral**, **DeXtral Kompakt**, **Vektor**, its **VX** expander, **KlokSpid MkII**, its **KX** expander, and **KordZ** modules always mention **Licensed (full version for everyone)**, whatever a license V2 keyfile is installed or not. These modules always operate without any restriction!
 
 ---
 
@@ -344,7 +344,7 @@ Without a valid personal license V2 keyfile, _FranKe_, _FroeZe_, _FroeZe-X_, _Fr
 
 A personal license keyfile is sent to OhmerPrems members (by email exclusively), including detailled instructions to install it (body of email). The presence of valid license keyfile unlocks (immediately) all concerned modules to **full version**. No need to download/install another package (full and free/trial are using the same binary code).
 
-However, _Vektor_ (and its expander, _VX_), _KlokSpid MkII_ (and its _KX_ expander), future _DeXtral_ / _DeXtral Kompakt_, and _KordZ_ modules always operate as full version, whatever a license V2 keyfile is installed or not, because these modules are always free for everyone, without any feature limitation!
+However, _Vektor_ (and its expander, _VX_), _KlokSpid MkII_ (and its _KX_ expander), _KordZ_, and (future) _DeXtral_ / _DeXtral Kompakt_ modules always operate as full version (whatever a license V2 keyfile is installed or not), because these modules are always free for everyone, without any feature limitation!
 
 All *OhmerPrems* members will benefit all **lifetime** updates/upgrades, but also they benefit all future *OhmerPrems* modules, always as full version, without any additional charge! **It's a perpetual license scheme**.
 
@@ -354,7 +354,7 @@ To become *OhmerPrems* member, simply send **15 euros** via PayPal.Me. If requir
 
 ---
 
-Winter 2026: please consider 15 euros fee remains very fair! this fee will not change during 2026 and 2027.
+Winter 2026/2027: please consider 15 euros fee remains very fair! this fee will not change during 2026 and 2027.
 
 **Very important: do not forget to indicate:**
 - your first and last name (personal name only, **company name and "nickname" aren't accepted**).
