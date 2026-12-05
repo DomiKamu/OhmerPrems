@@ -16,7 +16,7 @@ Also, in case of your current rack doesn't embed any VCV AUDIO module (or presen
 
 ## **WHAT IS OHMERPREMS?**
 
-*OhmerPrems* is a commercial plugin, based on shareware concept, designed for VCV Rack 2. The plugin embeds both **Premium** modules (**full version** modules for customers who have a valid license V2 keyfile, or as **Free/Trial** with limited features, otherwise). Also, some modules are free for everyone (license V2 keyfile is not required to operate them as full version). Source code is not published (closed proprietary source code).
+*OhmerPrems* is a commercial plugin, based on shareware concept, designed for VCV Rack 2. The plugin embeds both **Premium** modules (**full version** modules for customers who have a valid license V2 keyfile, or as **Free/Trial** with limited features otherwise), and some modules are free for everyone (license V2 keyfile is not required to operate them as full version). OhmerPrems source code is not published (closed proprietary source code).
 
 :warning: Please check both **Free/Trial version** and **Full version** topics, by following [this link](#freevsfull) (near bottom of this page).
 
@@ -83,7 +83,7 @@ Following animation is showing **all 8 models** (panel themes) of _Vektor_ modul
 
 ![](docs/modules/Vektor/_img/AnimVektorModelsV4.gif)
 
-:information_source: _Vektor_ and _VX_ modules will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, KordZ, and (future) DeXtral Kompakt modules.
+:information_source: _Vektor_ and _VX_ modules will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, KordZ, and (future) DeXtral / DeXtral Kompakt modules.
 
 ---
 
@@ -101,7 +101,7 @@ However, during development, I'll publish **Pre-release v2.6.14 ALPHA ("Daily" b
 
 You'll can download fom [_Pre-release v2.6.14 ALPHA ("Daily" builds)_](https://github.com/DomiKamu/OhmerPrems/releases/tag/v2.6.14), for manual download & install/update.
 
-:warning: **The _DeXtral_ module requires a license V2 keyfile** in order to save your sound design sessions, and DX7 SysEx export ability. Otherwise, the module will work as "player", exactly like the _DeXtral Kompakt_ module.
+:information_source: _DeXtral_ module will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like DeXtral Kompakt, Vektor & VX, KlokSpid MkII & KX, KordZ, and (future) DeXtral Kompakt modules.
 
 [**DeXtral User's Manual**](docs/modules/DeXtral/Manual.md) is also under construction (as "draft" status).
 
@@ -121,7 +121,7 @@ However, during development, I'll publish **Pre-release v2.6.14 ALPHA "Daily" bu
 
 You'll can download fom [_Pre-release v2.6.14 ALPHA ("Daily" builds)_](https://github.com/DomiKamu/OhmerPrems/releases/tag/v2.6.14), for manual download & install/update.
 
-:information_source: _DeXtral Kompakt_ module will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like Vektor / VX, KlokSpid MkII & KX, and KordZ modules.
+:information_source: _DeXtral Kompakt_ module will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like DeXtral, Vektor & VX, KlokSpid MkII & KX, KordZ, and (future) DeXtral modules.
 
 [**DeXtral Kompakt User's Manual**](docs/modules/DeXtral-Kompakt/Manual.md) is also under construction (as "draft" status).
 
@@ -139,13 +139,13 @@ Following animation is showing **all 8 models** (panel themes) of _KlokSpid MkII
 
 **KX expander** module inherits KlokSpid MkII model as soon as it placed along (left-side, without space) KlokSpid MkII module.
 
-:information_source: _KlokSpid MkII_ / _KX_ modules will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like Vektor / VX, KordZ, and (future) DeXtral Kompakt modules.
+:information_source: _KlokSpid MkII_ / _KX_ modules will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like Vektor & VX, KordZ, and (future) DeXtral / DeXtral Kompakt modules.
 
 ---
 
 ## **FroeZe (and FroeZe-X / FroeZe-SX expanders)**
 
-:warning: **No sound (by Audio Engine) is meaning you don't have a license V2 keyfile (the module is running as "Free/Trial", instead of as full version). Free/Trial version is limited to edit fourth first tracks (BD, SD, CH, and OH), and/or only Oberheim DMX, Drumulator, LinnDrum, Roland 707, and Roland 808 drum machines are allowed (all other drum machines are muted).** Also, without license V2 keyfile, FroeZe module (and expanders) may have more feature limitations (indicated in the Quick Guide).
+:warning: **No sound (by Audio Engine) is meaning you don't have a license V2 keyfile (the module is running as "Free/Trial", instead of as full version). Free/Trial version is limited to edit fourth first tracks (BD, SD, CH, and OH), and/or only Oberheim DMX, Drumulator, LinnDrum, Roland 707, and Roland 808 drum machines are allowed (all other drum machines are muted).** Also, without license V2 keyfile, FroeZe module (and FroeZe-X / FroeZe-SX expanders) have feature limitations!
 
 [Please click here to read FroeZe/FroeZe-X/FroeZe-SX specifications & **Quick Guide**](docs/modules/FroeZe/Manual.md)
 
@@ -214,7 +214,7 @@ FroeZe (and FroeZe-X / FroeZe-SX expanders) comes in 6 models (panel themes):
 
 ## **QuadPercs**
 
-:warning: **No sound for particular drum machine + drum kit is meaning you don't have a license V2 keyfile (while the module is running as "Free", instead of "Full"). Free version is limited to only Oberheim DMX, Drumulator, LinnDrum, Roland 707 and Roland 808 (all other drum machines are muted, it's normal)**.
+:warning: **No sound for particular drum machine + drum kit is meaning you don't have a license V2 keyfile (while the module is running as "Free/Trial", instead of "Full"). Free/Trial version is limited to only Oberheim DMX, Drumulator, LinnDrum, Roland 707 and Roland 808 (all other drum machines are muted, this behavior is normal)**.
 
 However, you are able to _preview_ ANY sound, but by **disconnecting trigger input cable first** on related channel. While the cable is disconnected, you can preview selected drum kit sound when you select another drum kit or another drum machine. It's a good way, for non-OhmerPrems members who are using QuadPercs as "Free/Trial", to have a chance to listen all drum machines/drum kits sounds, at any engine's samplerate inside 44.1kHz to 192kHz range. When the channel input is patched, the preview feature is disabled for related channel.
 
@@ -286,7 +286,7 @@ KordZ module comes in 6 models (panel themes):
 - _Deepblue "Signature"_
 - _Titanium "Signature"_
 
-:information_source: _KordZ_ module will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like Vektor / VX, KlokSpid MkII & KX, and (future) DeXtral Kompakt modules.
+:information_source: _KordZ_ module will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like Vektor & VX, KlokSpid MkII & KX, and (future) DeXtral / DeXtral Kompakt modules.
 
 ---
 
@@ -336,7 +336,7 @@ Also, lastest stable plugin release is always available from VCV Library, for as
 - [Whole OhmerPrems plugin](https://library.vcvrack.com/OhmerPrems)
 - [Per module (all Ohmer and OhmerPrems are listed)](https://library.vcvrack.com/?query=&brand=Ohmer+Modules&tag=&license=)
 
-Without a valid personal license V2 keyfile, _DeXtral_, _FranKe_, _FroeZe_ / _FroeZe-X_ / _FroeZe-SX_, and _QuadPercs_ modules run as "Free/Trial", with some feature limitations.
+Without a valid personal license V2 keyfile, _FranKe_, _FroeZe_, _FroeZe-X_, _FroeZe-SX_, and _QuadPercs_ modules run as "Free/Trial", with some feature limitations.
 
 ---
 
@@ -344,19 +344,17 @@ Without a valid personal license V2 keyfile, _DeXtral_, _FranKe_, _FroeZe_ / _Fr
 
 A personal license keyfile is sent to OhmerPrems members (by email exclusively), including detailled instructions to install it (body of email). The presence of valid license keyfile unlocks (immediately) all concerned modules to **full version**. No need to download/install another package (full and free/trial are using the same binary code).
 
-However, _Vektor_ (and its expander, _VX_), _KlokSpid MkII_ (and its _KX_ expander), future _DeXtral Kompakt_, and _KordZ_ modules always operate as full version, whatever a license V2 keyfile is installed or not, because these modules are always free for everyone, without any feature limitation!
+However, _Vektor_ (and its expander, _VX_), _KlokSpid MkII_ (and its _KX_ expander), future _DeXtral_ / _DeXtral Kompakt_, and _KordZ_ modules always operate as full version, whatever a license V2 keyfile is installed or not, because these modules are always free for everyone, without any feature limitation!
 
 All *OhmerPrems* members will benefit all **lifetime** updates/upgrades, but also they benefit all future *OhmerPrems* modules, always as full version, without any additional charge! **It's a perpetual license scheme**.
 
-To become *OhmerPrems* member, simply send **7.50 euros** via PayPal.Me (during Black Friday period, until December 1st, instead of 15 euros). If required, please convert your local currency first, to fit with 7.50 (or a bit more) euros, otherwise your payment will not be accepted (and refurbished). Payment only via [my "PayPal.Me" (Dominique CAMUS @DominiqueCAMUS - BARJAC)](https://www.paypal.com/paypalme/DominiqueCAMUS).
+To become *OhmerPrems* member, simply send **15 euros** via PayPal.Me. If required, please convert your local currency first, to fit with 15.00 (or a bit more) euros, otherwise your payment will not be accepted (and refurbished). Payment only via [my "PayPal.Me" (Dominique CAMUS @DominiqueCAMUS - BARJAC)](https://www.paypal.com/paypalme/DominiqueCAMUS).
 
 :warning: as often asked in private message, **you'll cannot buy a license keyfile directly from the VCV Store**.
 
 ---
 
-## Black Friday: the license fee is temporary reduced to 7.50 euros (instead of 15 euros), until December 1st, 2026.
-
-PLEASE IGNORE THIS -> Summer 2026: please consider 15 euros fee remains very fair! this fee will not change during 2026.
+Winter 2026: please consider 15 euros fee remains very fair! this fee will not change during 2026 and 2027.
 
 **Very important: do not forget to indicate:**
 - your first and last name (personal name only, **company name and "nickname" aren't accepted**).
@@ -365,7 +363,7 @@ PLEASE IGNORE THIS -> Summer 2026: please consider 15 euros fee remains very fai
 
 New subscription requires max. 24 hours for processing, in general less, often couple of hours, sometimes delivered after... minutes, after PayPal payment notification. 
 
-Please consider **incomplete/not regular fee informations or/and payment less than 7.50 euros equivalent will be refurbished**.
+Please consider **incomplete/not regular fee informations or/and payment less than 15 euros equivalent will be refurbished**.
 
 Thanks for your understanding!
 
