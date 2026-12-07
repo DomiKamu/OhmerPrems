@@ -97,7 +97,7 @@ You can consider:
 
 :information_source: _DeXtral_ module doesn't use Google's **Music Synthesizer for Android ([MSFA](https://github.com/google/music-synthesizer-for-android))** library. Also, it doesn't use IA-generated source code! All of my stuff are coming from long investigations and studies around my old Yamaha DX7 (firmware 1.8) hardware synthesizer.
 
-:warning: _DeXtral_ module requires a license V2 keyfile in order to access to cartridge banks, otherwise only INT (internal) bank can be used (left button is indicated as INOP.).
+:warning: _DeXtral_ module requires a license V2 keyfile in order to access to additional cartridge banks (CART 1/2/3). Without license V2 keyfile, only internal (INT) soundbank can be used, cartridges can't be reached (left button is labelled as "INOP."). I assume this restriction as very fair!
 
 ---
 
