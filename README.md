@@ -83,7 +83,7 @@ Following animation is showing **all 8 models** (panel themes) of _Vektor_ modul
 
 ![](docs/modules/Vektor/_img/AnimVektorModelsV4.gif)
 
-:information_source: _Vektor_ and _VX_ modules are **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, KordZ, and (future) DeXtral Kompakt modules.
+:information_source: _Vektor_ and _VX_ modules are **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, KordZ, and (future) DeXtral & DeXtral Kompakt modules.
 
 ---
 
@@ -101,7 +101,7 @@ However, during development, I'll publish **Pre-release v2.6.14 ALPHA ("Daily" b
 
 You'll can download fom [_Pre-release v2.6.14 ALPHA ("Daily" builds)_](https://github.com/DomiKamu/OhmerPrems/releases/tag/v2.6.14), for manual download & install/update.
 
-:warning: _DeXtral_ module requires a valid license V2 keyfile to operate as full version (without limitation/restriction).
+:information_source: _DeXtral_ module is **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, KordZ, and (future) DeXtral Kompakt modules.
 
 [**DeXtral User's Manual**](docs/modules/DeXtral/Manual.md) is also under construction (as "draft" status).
 
@@ -121,7 +121,7 @@ However, during development, I'll publish **Pre-release v2.6.14 ALPHA "Daily" bu
 
 You'll can download fom [_Pre-release v2.6.14 ALPHA ("Daily" builds)_](https://github.com/DomiKamu/OhmerPrems/releases/tag/v2.6.14), for manual download & install/update.
 
-:information_source: _DeXtral Kompakt_ module will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, Vektor & VX, and KordZ modules.
+:information_source: _DeXtral Kompakt_ module will be **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, Vektor & VX, KordZ, and (future) DeXtral modules.
 
 [**DeXtral Kompakt User's Manual**](docs/modules/DeXtral-Kompakt/Manual.md) is also under construction (as "draft" status).
 
@@ -139,7 +139,7 @@ Following animation is showing **all 8 models** (panel themes) of _KlokSpid MkII
 
 **KX expander** module inherits KlokSpid MkII model as soon as it placed along (left-side, without space) KlokSpid MkII module.
 
-:information_source: _KlokSpid MkII_ and _KX_ modules are **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like Vektor & VX, KordZ, and (future) DeXtral Kompakt modules.
+:information_source: _KlokSpid MkII_ and _KX_ modules are **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like Vektor & VX, KordZ, and (future) DeXtral & DeXtral Kompakt modules.
 
 ---
 
@@ -286,7 +286,7 @@ KordZ module comes in 6 models (panel themes):
 - _Deepblue "Signature"_
 - _Titanium "Signature"_
 
-:information_source: _KordZ_ module is **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, Vektor & VX, KordZ, and (future) DeXtral Kompakt modules.
+:information_source: _KordZ_ module is **free for everyone**, meaning it will operate as **full version**, whatever you're owner of a license V2 keyfile or not, exactly like KlokSpid MkII & KX, Vektor & VX, KordZ, and (future) DeXtral & DeXtral Kompakt modules.
 
 ---
 
@@ -311,7 +311,7 @@ Full version: Oberheim DMX, Drumulator, Korg KR-55, Korg Minipops, LinnDrum, Rol
 
 ## HOW TO CHECK YOUR PERSONAL LICENSE KEYFILE INSTALLATION?
 
-Over **FroeZe** (also **FroeZe-SX** & **FroeZe-X** expanders), **QuadPercs**, or (future) **DeXtral** module, just do a right-mouse click to bring its contextual menu. At the bottom of this menu, if the grayed entry indicates **License (V2):** followed by your partial license key (most digits are masked by 4-star characters) is meaning your license V2 keyfile is valid for **all OhmerPrems modules**. All are explained in the email body when you receive your personal license V2 keyfile!
+Over **FroeZe** (also **FroeZe-SX** & **FroeZe-X** expanders), or **QuadPercs** module, just do a right-mouse click to bring its contextual menu. At the bottom of this menu, if the grayed entry indicates **License (V2):** followed by your partial license key (most digits are masked by 4-star characters) is meaning your license V2 keyfile is valid for **all OhmerPrems modules**. All are explained in the email body when you receive your personal license V2 keyfile!
 
 Otherwise, the same grayed menu entry indicates **Free/Trial**, followed by limitation/restriction summary between brackets.
 
@@ -323,7 +323,7 @@ If your personal license V2 keyfile is correctly installed, the partial key of t
 
 Concerning the **FranKe** module, the process is different: press its **SETUP** button (identified by a printed "gear" on the panel): the license status is visible on track 8 display. Press the same button (identified by a printed "exit door" on the panel) to exit SETUP and return to production.
 
-Other modules such **DeXtral Kompakt**, **Vektor**, its **VX** expander, **KlokSpid MkII**, its **KX** expander, and **KordZ** modules always mention **Licensed (full version for everyone)**, whatever a license V2 keyfile is installed or not. These modules always operate without any limitation/restriction!
+Other modules such (future) **DeXtral**, (future) **DeXtral Kompakt**, **Vektor**, its **VX** expander, **KlokSpid MkII**, its **KX** expander, and **KordZ** modules always mention **Licensed (full version for everyone)**, whatever a license V2 keyfile is installed or not. These modules always operate without any limitation/restriction!
 
 ---
 
@@ -336,7 +336,7 @@ Also, lastest stable plugin release is always available from VCV Library, for as
 - [Whole OhmerPrems plugin](https://library.vcvrack.com/OhmerPrems)
 - [Per module (all Ohmer and OhmerPrems are listed)](https://library.vcvrack.com/?query=&brand=Ohmer+Modules&tag=&license=)
 
-Without a valid personal license V2 keyfile, _FranKe_, _FroeZe_, _FroeZe-X_, _FroeZe-SX_, _QuadPercs_ and (future) _DeXtral_ modules run as "Free/Trial", with some feature limitations/restrictions.
+Without a valid personal license V2 keyfile, _FranKe_, _FroeZe_, _FroeZe-X_, _FroeZe-SX_, and _QuadPercs_ modules run as "Free/Trial", with some feature limitations/restrictions.
 
 ---
 
@@ -344,7 +344,7 @@ Without a valid personal license V2 keyfile, _FranKe_, _FroeZe_, _FroeZe-X_, _Fr
 
 A personal license keyfile is sent to OhmerPrems members (by email exclusively), including detailled instructions to install it (body of email). The presence of valid license keyfile unlocks (immediately) all concerned modules to **full version**. No need to download/install another package (both full and free/trial are sharing the same binaries).
 
-However, _Vektor_ (and its expander, _VX_), _KlokSpid MkII_ (and its _KX_ expander), _KordZ_, and (future) _DeXtral Kompakt_ modules always operate as full version (whatever a license V2 keyfile is installed or not), because these modules are always free for everyone, without any feature limitation!
+However, _Vektor_ (and its expander, _VX_), _KlokSpid MkII_ (and its _KX_ expander), _KordZ_, and (future) _DeXtral_ / _DeXtral Kompakt_ modules always operate as full version (whatever a license V2 keyfile is installed or not), because these modules are always free for everyone, without any feature limitation!
 
 All *OhmerPrems* members will benefit all **lifetime** updates/upgrades, but also they benefit all future *OhmerPrems* modules, always as full version, without any additional charge! **It's a perpetual license scheme**.
 
